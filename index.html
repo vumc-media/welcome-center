@@ -79,6 +79,7 @@ html, body {
 }
 
 /* COLORS */
+.welcome { background: linear-gradient(135deg, #001f3f, #0a4ea3); }
 .red    { background: linear-gradient(135deg, #a5001e, #d81b3a); }
 .blue   { background: linear-gradient(135deg, #0a3c73, #1e6fd1); }
 .green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
@@ -98,8 +99,23 @@ html, body {
 <body>
 <div class="ticker-wrap">
 
-  <!-- Welcome Center -->
-  <div class="card red show">
+  <!-- WELCOME -->
+  <div class="card welcome show">
+    <div class="icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M3 10.5L12 3l9 7.5"/>
+        <path d="M5 9.5V20h14V9.5"/>
+        <path d="M9 20v-6h6v6"/>
+      </svg>
+    </div>
+    <div class="text">
+      <div class="headline">Welcome to Versailles UMC</div>
+      <p class="subtext">We’re glad you’re here today</p>
+    </div>
+  </div>
+
+  <!-- WELCOME CENTER -->
+  <div class="card red">
     <div class="icon">
       <svg viewBox="0 0 24 24">
         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
@@ -112,7 +128,7 @@ html, body {
     </div>
   </div>
 
-  <!-- Signups -->
+  <!-- SIGN UPS -->
   <div class="card blue">
     <div class="icon">
       <svg viewBox="0 0 24 24">
@@ -126,7 +142,7 @@ html, body {
     </div>
   </div>
 
-  <!-- Media Center -->
+  <!-- MEDIA CENTER -->
   <div class="card green">
     <div class="icon">
       <svg viewBox="0 0 24 24">
@@ -139,7 +155,7 @@ html, body {
     </div>
   </div>
 
-  <!-- Nursery -->
+  <!-- NURSERY -->
   <div class="card purple">
     <div class="icon">
       <svg viewBox="0 0 24 24">
@@ -153,7 +169,7 @@ html, body {
     </div>
   </div>
 
-  <!-- Cry Room -->
+  <!-- CRY ROOM -->
   <div class="card orange">
     <div class="icon">
       <svg viewBox="0 0 24 24">
@@ -166,7 +182,7 @@ html, body {
     </div>
   </div>
 
-  <!-- Sensory -->
+  <!-- SENSORY ROOM -->
   <div class="card teal">
     <div class="icon">
       <svg viewBox="0 0 24 24">
